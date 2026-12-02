@@ -2,6 +2,20 @@
 
 Página web personal creada durante el curso de **HTML y CSS**, a partir del módulo 03 y personalizada con mi información académica.
 
+## Vista previa
+
+### Página principal
+
+![Página principal](assets/index.png)
+
+### Vista en celular
+
+![Página principal en celular](assets/index-movil.png)
+
+### Currículum
+
+![Currículum](assets/cv.png)
+
 ## Descripción
 
 La página me presenta y muestra mis materias, mi universidad y mi horario de clases. Incluye una sección de contacto con un formulario y ejercicios de práctica de estilos con CSS.
@@ -15,6 +29,13 @@ La página me presenta y muestra mis materias, mi universidad y mi horario de cl
 - **Formulario de contacto:** campos de nombre y carrera.
 - **Horario de materias:** tabla con materia, días y horario.
 
+## Diseño
+
+- Encabezado con degradado azul y barra de navegación fija.
+- Cada sección se muestra en una tarjeta con sombra.
+- Tabla de horario con filas alternadas y resalte al pasar el cursor.
+- Diseño adaptable a pantallas pequeñas con `@media`.
+
 ## Archivos
 
 | Archivo | Descripción |
@@ -22,6 +43,7 @@ La página me presenta y muestra mis materias, mi universidad y mi horario de cl
 | `index.html` | Página principal. |
 | `style.css` | Estilos de la página. |
 | `CV.html` | Página de currículum. |
+| `assets/` | Capturas de pantalla usadas en este README. |
 | `README.md` | Este documento. |
 
 ## Conceptos practicados
@@ -31,6 +53,7 @@ La página me presenta y muestra mis materias, mi universidad y mi horario de cl
 - Listas, tablas, formularios, imágenes y enlaces.
 - Selectores de clase e id en CSS.
 - Distribución de elementos con Flexbox.
+- Diseño responsivo con media queries.
 
 ## Cómo abrirlo
 
