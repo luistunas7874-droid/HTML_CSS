@@ -1,0 +1,46 @@
+# Proyecto personal de Luis Andrés Tuñas Esparza
+
+Página web personal creada durante el curso de **HTML y CSS**, a partir del módulo 03 y personalizada con mi información académica.
+
+## Descripción
+
+La página me presenta y muestra mis materias, mi universidad y mi horario de clases. Incluye una sección de contacto con un formulario y ejercicios de práctica de estilos con CSS.
+
+## Contenido de la página
+
+- **Sobre mí:** presentación personal.
+- **Flexbox:** ejercicio con tres cajas (HTML, CSS y JavaScript) acomodadas con Flexbox.
+- **Mis materias favoritas:** lista de materias organizada por día de la semana.
+- **Mi universidad:** descripción y enlace a la página de la Universidad de Guadalajara.
+- **Formulario de contacto:** campos de nombre y carrera.
+- **Horario de materias:** tabla con materia, días y horario.
+
+## Archivos
+
+| Archivo | Descripción |
+| --- | --- |
+| `index.html` | Página principal. |
+| `style.css` | Estilos de la página. |
+| `CV.html` | Página de currículum. |
+| `README.md` | Este documento. |
+
+## Conceptos practicados
+
+- Estructura de una página con etiquetas semánticas (`header`, `nav`, `main`, `section`, `footer`).
+- Navegación interna con enlaces a secciones (`#id`).
+- Listas, tablas, formularios, imágenes y enlaces.
+- Selectores de clase e id en CSS.
+- Distribución de elementos con Flexbox.
+
+## Cómo abrirlo
+
+Abre el archivo `index.html` en tu navegador, o usa la extensión **Live Server** de VS Code.
+
+## Tecnologías
+
+- HTML5
+- CSS3
+
+## Autor
+
+**Luis Andrés Tuñas Esparza** — [@luistunas7874-droid](https://github.com/luistunas7874-droid)
