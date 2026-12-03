@@ -67,3 +67,8 @@ Abre el archivo `index.html` en tu navegador, o usa la extensión **Live Server*
 ## Autor
 
 **Luis Andrés Tuñas Esparza** — [@luistunas7874-droid](https://github.com/luistunas7874-droid)
+
+## Ver en línea
+
+- Página principal: https://luistunas7874-droid.github.io/HTML_CSS/alumnos/luis-andres/index.html
+- Currículum: https://luistunas7874-droid.github.io/HTML_CSS/alumnos/luis-andres/CV.html
